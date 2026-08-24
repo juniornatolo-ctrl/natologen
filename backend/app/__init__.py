@@ -1,0 +1,1 @@
+"""NatoloGen FastAPI Application Package."""
